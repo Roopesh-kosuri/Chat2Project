@@ -3,7 +3,7 @@
 > **Convert raw AI chat output into complete, runnable software project folders instantly.**
 > *Works 100% locally in your browser with offline regex parsing, plus multi-model AI deep reconstruction (Gemini, ChatGPT, Groq, Claude, DeepSeek, OpenRouter).*
 
-[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://chat2-project.vercel.app/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-19.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![Security Guard](https://img.shields.io/badge/Security-Rate_Limited_%26_DDoS_Guard-10B981?style=for-the-badge&logo=shield&logoColor=white)](#security--protection-features)
@@ -12,7 +12,7 @@
 ---
 
 ## 🌟 Key Features
-
+Deployed version :- https://chat2-project.vercel.app/
 - ⚡ **100% Local Client Parsing (No API Key Required)**: Runs entirely inside your browser using a multi-pass regex & AST path inference engine. Fast, private, zero cost.
 - 🤖 **Multi-Model AI Deep Reconstruction**: When chat outputs are truncated, messy, or extra large, optionally trigger AI Deep Parsing with your choice of model provider:
   - **Google Gemini** (*Gemini 3.6 Flash / 2.5 Flash*)
