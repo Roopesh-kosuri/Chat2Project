@@ -1,0 +1,6 @@
+{
+  "name": "Chat2Project",
+  "description": "Convert AI chat responses into complete, runnable project folders automatically with intelligent parsing, diff viewer, Monaco editor, and IDE exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
